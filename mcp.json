@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "granary-data": {
+      "url": "https://granary-mcp.jzeichner.workers.dev/mcp",
+      "type": "streamable-http"
+    }
+  }
+}
