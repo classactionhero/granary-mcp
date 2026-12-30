@@ -1,0 +1,10 @@
+{
+  "name": "granary-data",
+  "description": "Granary Data catalog: joined public-records datasets and priced joins. Free read-only tools.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "granary-data": {
+      "httpUrl": "https://granary-mcp.jzeichner.workers.dev/mcp"
+    }
+  }
+}
