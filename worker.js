@@ -67,7 +67,7 @@ const SOURCE_LINE =
 // computed from the same sales policy the human catalog page runs.
 // BUY_ENABLED is the exact set the Dec 25, 2026 checkout wiring put
 // Stripe license buttons on (9 flagships + priced joins carrying a
-// verified denominator or baked floor, per Jordan's 2026-12-25
+// verified denominator or baked floor, per the 2026-12-25
 // policy): those entries buy through the two catalog license
 // payment links with the entry id as client_reference_id, exactly
 // as on granarydata.pages.dev. Priced entries outside the set and
