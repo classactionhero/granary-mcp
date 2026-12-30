@@ -1,0 +1,6 @@
+{
+  "name": "granary-data",
+  "version": "1.0.0",
+  "description": "Granary Data catalog: joined public-records datasets and priced joins. Free read-only tools.",
+  "mcpServers": "./mcp.json"
+}
